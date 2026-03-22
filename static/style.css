@@ -1,0 +1,159 @@
+/* ===== GLOBAL ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #e2e8f0;
+    text-align: center;
+    margin: 0;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    margin-top: 80px;
+    background: rgba(17, 24, 39, 0.85);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 20px;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.7);
+    transition: 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== HEADING ===== */
+h1 {
+    margin-bottom: 20px;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* ===== INPUT ===== */
+input {
+    margin: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #1e293b;
+    color: white;
+    width: 80%;
+    transition: 0.3s;
+}
+
+input:hover {
+    background: #334155;
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #22c55e, #4ade80);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+/* ===== DASHBOARD BUTTON ===== */
+.dashboard-btn {
+    background: linear-gradient(135deg, #3b82f6, #60a5fa);
+}
+
+.dashboard-btn:hover {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+/* ===== RESULT BOX ===== */
+#result {
+    margin-top: 20px;
+    white-space: pre-line;
+    font-size: 14px;
+    background: #020617;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #1e293b;
+    text-align: left;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* TABLE HEAD */
+th {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    padding: 12px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* TABLE CELLS */
+td {
+    border-bottom: 1px solid #334155;
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* ROW HOVER EFFECT */
+tr:hover {
+    background: rgba(59, 130, 246, 0.1);
+}
+
+/* ZEBRA STRIPES */
+tr:nth-child(even) {
+    background: rgba(30, 41, 59, 0.5);
+}
+
+/* HASH FIX */
+.hash {
+    word-break: break-all;
+    max-width: 200px;
+    font-size: 11px;
+}
+
+/* STATUS COLORS */
+.safe {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+.suspicious {
+    color: #facc15;
+    font-weight: bold;
+}
+
+.danger {
+    color: #ef4444;
+    font-weight: bold;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}

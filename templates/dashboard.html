@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📊 Scan Dashboard</h1>
+
+    {% if scans %}
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>File</th>
+                <th>Hash</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for scan in scans %}
+            <tr>
+                <td>{{ scan[0] }}</td>
+                <td>{{ scan[1] }}</td>
+                <td class="hash">{{ scan[2] }}</td>
+                <td>
+                    {% if "Safe" in scan[3] %}
+                        <span style="color:green;">{{ scan[3] }}</span>
+                    {% elif "Suspicious" in scan[3] %}
+                        <span style="color:orange;">{{ scan[3] }}</span>
+                    {% else %}
+                        <span style="color:red;">{{ scan[3] }}</span>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    {% else %}
+        <p>⚠ No scans available yet</p>
+    {% endif %}
+
+    <a href="/">
+        <button>⬅ Back</button>
+    </a>
+</div>
+
+</body>
+</html>
